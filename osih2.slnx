@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/osih2.api.tests/osih2.api.tests.csproj" />
+    <Project Path="backend/osih2.api/osih2.api.csproj" />
+  </Folder>
+  <Folder Name="/data/">
+    <File Path="data/system_a_orders.json" />
+    <File Path="data/system_b_orders.csv" />
+    <Project Path="data/osih2.data.tests/osih2.data.tests.csproj" />
+    <Project Path="data/osih2.data/osih2.data.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/osih2.web.tests/osih2.web.tests.csproj" />
+    <Project Path="frontend/osih2.web/osih2.web.csproj" />
+  </Folder>
+  <Folder Name="/model/">
+    <Project Path="model/osih2.model.tests/osih2.model.tests.csproj" />
+    <Project Path="model/osih2.model/osih2.model.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="DATA_FILE_PATH_RESOLUTION.md" />
+    <File Path="DEVELOPMENT.md" />
+    <File Path="PLAN.md" />
+    <File Path="PROMPT.md" />
+    <File Path="README.md" />
+    <File Path="REQUIREMENTS.md" />
+  </Folder>
+</Solution>

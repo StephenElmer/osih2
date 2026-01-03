@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.1" />
+    <PackageReference Include="Scalar.AspNetCore" Version="1.2.61" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../model/osih2.model/osih2.model.csproj" />
+    <ProjectReference Include="../../data/osih2.data/osih2.data.csproj" />
+  </ItemGroup>
+
+</Project>
